@@ -1,7 +1,8 @@
 streamlit
-groq
+pymupdf
+chromadb<1.0
+pysqlite3-binary
 langchain-text-splitters
 sentence-transformers
-chromadb
-pymupdf
+tqdm
 python-dotenv
